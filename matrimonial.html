@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Wedding Biodata</title>
+
+<style>
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family:'Segoe UI', sans-serif;
+  background:linear-gradient(135deg,#fff1f2,#fde2e4);
+}
+
+/* Container */
+
+.container{
+  max-width:900px;
+  margin:40px auto;
+  background:white;
+  padding:30px;
+  border-radius:16px;
+  box-shadow:0 15px 40px rgba(0,0,0,0.1);
+}
+
+h1{
+  text-align:center;
+  color:#9f1239;
+  margin-bottom:30px;
+}
+
+/* Sections */
+
+.section{
+  margin-bottom:28px;
+  padding:20px;
+  border-radius:14px;
+  background:linear-gradient(145deg,#fff,#ffe4e6);
+  border:1px solid #fecdd3;
+}
+
+.section h3{
+  margin:0 0 15px 0;
+  color:#be185d;
+}
+
+/* Grid layout */
+
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+}
+
+.full{
+  grid-column:1/-1;
+}
+
+/* Fields */
+
+label{
+  display:block;
+  font-size:14px;
+  margin-bottom:5px;
+  color:#881337;
+}
+
+input,select,textarea{
+  width:100%;
+  padding:10px;
+  border-radius:8px;
+  border:1px solid #fda4af;
+  font-size:14px;
+  background:white;
+}
+
+input:focus,select:focus,textarea:focus{
+  outline:none;
+  border-color:#be185d;
+  box-shadow:0 0 0 2px rgba(190,24,93,0.15);
+}
+
+/* Options */
+
+.options{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.options label{
+  font-size:14px;
+}
+
+/* Button */
+
+button{
+  width:100%;
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  background:linear-gradient(90deg,#be185d,#ec4899);
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+}
+
+button:hover{
+  transform:translateY(-1px);
+  box-shadow:0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* Responsive */
+
+@media(max-width:700px){
+  .grid{
+    grid-template-columns:1fr;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>💍 Matrimonial Biodata</h1>
+
+<!-- Personal -->
+
+<div class="section">
+<h3>Personal Information</h3>
+
+<div class="grid">
+
+<div>
+<label>Full Name</label>
+<input type="text">
+</div>
+
+<div>
+<label>Date of Birth</label>
+<input type="date">
+</div>
+
+<div class="full">
+<label>Gender</label>
+<div class="options">
+<label><input type="radio" name="gender"> Male</label>
+<label><input type="radio" name="gender"> Female</label>
+<label><input type="radio" name="gender"> Others</label>
+</div>
+</div>
+
+<div>
+<label>Height</label>
+<input type="text">
+</div>
+
+<div>
+<label>Religion</label>
+<input type="text">
+</div>
+
+</div>
+</div>
+
+<!-- Marital -->
+
+<div class="section">
+<h3>Marital Status</h3>
+
+<div class="options">
+<label><input type="radio" name="status"> Never Married</label>
+<label><input type="radio" name="status"> Widow</label>
+<label><input type="radio" name="status"> Divorced</label>
+<label><input type="radio" name="status"> Married</label>
+</div>
+
+</div>
+
+<!-- Education -->
+
+<div class="section">
+<h3>Education & Career</h3>
+
+<div class="grid">
+
+<div>
+<label>Qualification</label>
+<input type="text">
+</div>
+
+<div>
+<label>Occupation</label>
+<input type="text">
+</div>
+
+<div class="full">
+<label>Annual Income</label>
+<select>
+<option>Select</option>
+<option>Below 30K</option>
+<option>50K</option>
+<option>1 Lakh</option>
+<option>Above 1 Lakh</option>
+</select>
+</div>
+
+</div>
+</div>
+
+<!-- Family -->
+
+<div class="section">
+<h3>Family Details</h3>
+
+<div class="grid">
+
+<div>
+<label>Father's Name</label>
+<input type="text">
+</div>
+
+<div>
+<label>Mother's Name</label>
+<input type="text">
+</div>
+
+</div>
+</div>
+
+<!-- Hobbies -->
+
+<div class="section">
+<h3>Hobbies & Lifestyle</h3>
+
+<div class="options">
+<label><input type="checkbox"> Reading</label>
+<label><input type="checkbox"> Traveling</label>
+<label><input type="checkbox"> Movies</label>
+<label><input type="checkbox"> Cooking</label>
+<label><input type="checkbox"> Music</label>
+<label><input type="checkbox"> Sports</label>
+</div>
+
+</div>
+
+<!-- Contact -->
+
+<div class="section">
+<h3>Contact Information</h3>
+
+<div class="grid">
+
+<div>
+<label>Mobile</label>
+<input type="text">
+</div>
+
+<div>
+<label>Email</label>
+<input type="email">
+</div>
+
+<div class="full">
+<label>Address</label>
+<textarea rows="3"></textarea>
+</div>
+
+</div>
+</div>
+
+<button>Submit Biodata</button>
+
+</div>
+
+</body>
+</html>
